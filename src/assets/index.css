@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@font-face {
+	font-family: "PoynterOSDisp-Semibold";
+	src: url("./fonts/PoynterOSDisp-Semibold.woff") format("woff");
+}
+
+@theme {
+	--font-title: "PoynterOSDisp-Semibold", "sans-serif";
+	--color-primary: #70766a;
+	--color-secondary: #f0e6de;
+	--color-text-secondary: #f0e6de;
+}
