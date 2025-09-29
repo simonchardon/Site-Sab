@@ -1,14 +1,50 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { Navigation } from "./Navigation";
+import { faBars } from "@fortawesome/free-solid-svg-icons";
+import { useState } from "react";
+import { NavLink } from "react-router";
+
 export const Header = () => {
-	return (
-		<header className="w-full h-50 bg-primary flex items-center px-5">
-			<img
-				src="/Logo header.png"
-				alt=""
-				className="border-r-2  border-text-secondary pr-4 mr-4"
-			/>
-			<h1 className="font-title tracking-tight text-6xl text-text-secondary">
-				à l’écoute des maux
-			</h1>
-		</header>
-	);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  return (
+    <header className="w-full bg-primary">
+      <div className="h-30 lg:h-36  flex items-center px-5 justify-between">
+        <NavLink to="/">
+          <div className="flex items-center ">
+            <img
+              src="/Logo header.png"
+              alt=""
+              className="sm:border-r-2 border-text-secondary pr-4 mr-4 w-24 lg:w-28 "
+            />
+            <h1 className="font-poynterDispNarrow pb-1 hidden sm:block text-6xl text-text-secondary">
+              à l’écoute des maux
+            </h1>
+          </div>
+        </NavLink>
+        <div className="mr-6 hidden 2xl:block">
+          <Navigation />
+        </div>
+        <button
+          type="button"
+          onClick={() => setIsMenuOpen(!isMenuOpen)}
+          className="mr-6 pt-1  2xl:hidden rounded-full h-12 w-12 flex items-center justify-center transition-all ease-in hover:bg-gray-200/10 active:bg-gray-200/10 cursor-pointer"
+        >
+          <FontAwesomeIcon
+            icon={faBars}
+            className="block text-3xl  text-text-secondary"
+          />
+        </button>
+      </div>
+      <div
+        className={`
+    2xl:hidden overflow-hidden border-t border-text-secondary/10
+    transition-all duration-300 ease-in-out
+    ${isMenuOpen ? "max-h-96 opacity-100" : "max-h-0 opacity-0"}
+  `}
+      >
+        <Navigation onLinkClick={() => setIsMenuOpen(false)} />
+      </div>
+    </header>
+  );
 };

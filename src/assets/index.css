@@ -1,12 +1,70 @@
 @import "tailwindcss";
 
+
+
 @font-face {
-	font-family: "PoynterOSDisp-Semibold";
-	src: url("./fonts/PoynterOSDisp-Semibold.woff") format("woff");
+  font-family: "Poynter Oldstyle Text";
+  src: url("/src/assets/fonts/PoynterOldstyleText-Roman.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
 }
 
+@font-face {
+  font-family: "Poynter Oldstyle Text";
+  src: url("/src/assets/fonts/PoynterOldstyleText-Italic.woff") format("woff");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Poynter Oldstyle Text";
+  src: url("/src/assets/fonts/PoynterOldstyleText-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Display variants */
+@font-face {
+  font-family: "Poynter Display";
+  src: url("/src/assets/fonts/PoynterOSDisp-Roman.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poynter Display";
+  src: url("/src/assets/fonts/PoynterOSDisp-Semibold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poynter Display";
+  src: url("/src/assets/fonts/PoynterOSDisp-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poynter Display";
+  src: url("/src/assets/fonts/PoynterOSDisp-BoldItalic.woff") format("woff");
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+@font-face {
+  font-family: "Poynter Display Narrow";
+  src: url("/src/assets/fonts/PoynterOSDispCond-Semibold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+
 @theme {
-	--font-title: "PoynterOSDisp-Semibold", "sans-serif";
+	--font-poynter: "Poynter Oldstyle Text", "sans-serif";
+	--font-poynterDisp: "Poynter Display", "sans-serif";
+	--font-poynterDispNarrow: "Poynter Display Narrow", "sans-serif";
 	--color-primary: #70766a;
 	--color-secondary: #f0e6de;
 	--color-text-secondary: #f0e6de;
