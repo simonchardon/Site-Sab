@@ -1,65 +1,61 @@
 @import "tailwindcss";
 
-
-
 @font-face {
-  font-family: "Poynter Oldstyle Text";
-  src: url("/src/assets/fonts/PoynterOldstyleText-Roman.woff") format("woff");
-  font-weight: 400;
-  font-style: normal;
+	font-family: "Poynter Oldstyle Text";
+	src: url("/src/assets/fonts/PoynterOldstyleText-Roman.woff") format("woff");
+	font-weight: 400;
+	font-style: normal;
 }
 
 @font-face {
-  font-family: "Poynter Oldstyle Text";
-  src: url("/src/assets/fonts/PoynterOldstyleText-Italic.woff") format("woff");
-  font-weight: 400;
-  font-style: italic;
+	font-family: "Poynter Oldstyle Text";
+	src: url("/src/assets/fonts/PoynterOldstyleText-Italic.woff") format("woff");
+	font-weight: 400;
+	font-style: italic;
 }
 
 @font-face {
-  font-family: "Poynter Oldstyle Text";
-  src: url("/src/assets/fonts/PoynterOldstyleText-Bold.woff") format("woff");
-  font-weight: 700;
-  font-style: normal;
+	font-family: "Poynter Oldstyle Text";
+	src: url("/src/assets/fonts/PoynterOldstyleText-Bold.woff") format("woff");
+	font-weight: 700;
+	font-style: normal;
 }
 
 /* Display variants */
 @font-face {
-  font-family: "Poynter Display";
-  src: url("/src/assets/fonts/PoynterOSDisp-Roman.woff") format("woff");
-  font-weight: 400;
-  font-style: normal;
+	font-family: "Poynter Display";
+	src: url("/src/assets/fonts/PoynterOSDisp-Roman.woff") format("woff");
+	font-weight: 400;
+	font-style: normal;
 }
 
 @font-face {
-  font-family: "Poynter Display";
-  src: url("/src/assets/fonts/PoynterOSDisp-Semibold.woff") format("woff");
-  font-weight: 600;
-  font-style: normal;
+	font-family: "Poynter Display";
+	src: url("/src/assets/fonts/PoynterOSDisp-Semibold.woff") format("woff");
+	font-weight: 600;
+	font-style: normal;
 }
 
 @font-face {
-  font-family: "Poynter Display";
-  src: url("/src/assets/fonts/PoynterOSDisp-Bold.woff") format("woff");
-  font-weight: 700;
-  font-style: normal;
+	font-family: "Poynter Display";
+	src: url("/src/assets/fonts/PoynterOSDisp-Bold.woff") format("woff");
+	font-weight: 700;
+	font-style: normal;
 }
 
 @font-face {
-  font-family: "Poynter Display";
-  src: url("/src/assets/fonts/PoynterOSDisp-BoldItalic.woff") format("woff");
-  font-weight: 700;
-  font-style: italic;
+	font-family: "Poynter Display";
+	src: url("/src/assets/fonts/PoynterOSDisp-BoldItalic.woff") format("woff");
+	font-weight: 700;
+	font-style: italic;
 }
-
 
 @font-face {
-  font-family: "Poynter Display Narrow";
-  src: url("/src/assets/fonts/PoynterOSDispCond-Semibold.woff") format("woff");
-  font-weight: 700;
-  font-style: normal;
+	font-family: "Poynter Display Narrow";
+	src: url("/src/assets/fonts/PoynterOSDispCond-Semibold.woff") format("woff");
+	font-weight: 700;
+	font-style: normal;
 }
-
 
 @theme {
 	--font-poynter: "Poynter Oldstyle Text", "sans-serif";
@@ -67,5 +63,13 @@
 	--font-poynterDispNarrow: "Poynter Display Narrow", "sans-serif";
 	--color-primary: #70766a;
 	--color-secondary: #f0e6de;
+	--color-brownprimary: #c77c57;
+	--color-brownsecondary: #d49a81;
 	--color-text-secondary: #f0e6de;
+}
+
+.image-triangle {
+	overflow: hidden;
+	clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+	/* polygon points = cut shape */
 }
