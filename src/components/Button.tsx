@@ -15,7 +15,7 @@ export const Button: React.FC<ButtonProps> = ({
   return (
     <NavLink to={to}>
       <div
-        className={`px-6 py-2  bg-secondary font-poynterDisp font-bold text-3xl text-primary border border-primary  rounded-full whitespace-nowrap flex items-center justify-center ${className}`}
+        className={`px-6 py-2  bg-secondary font-poynterDispNarrow font-bold text-3xl text-primary border border-primary  rounded-full whitespace-nowrap flex items-center justify-center ${className}`}
       >
         {label}
       </div>

@@ -64,7 +64,15 @@ export const Home = () => {
               </p>
             </div>
           </div>
-          <div className="flex-grow max-w-[55%] h-[800px] hidden lg:block w-4/6 bg-[url(/home.jpg)] bg-cover bg-center image-triangle"></div>
+          <div className="flex-grow max-w-[55%] h-[800px] hidden lg:block w-4/6 bg-[url(/home.jpg)] bg-cover bg-center image-triangle relative">
+            <div className="absolute bottom-[20%] right-[15%]">
+              <Button
+                label="Prennez rendez-vous !"
+                to="/book"
+                className="text-5xl"
+              />
+            </div>
+          </div>
         </div>
       </div>
       <div className="min-h-40 bg-brownprimary text-secondary flex flex-col items-center  justify-center">
@@ -105,7 +113,7 @@ export const Home = () => {
               Sabrina Monnot
             </h4>
             <div className="relative h-[400px] bg-[url(/sab.jpg)] bg-cover bg-center ">
-              <div className="inset-x-0 absolute -bottom-5 flex justify-center">
+              <div className="inset-x-0 absolute -bottom-6 flex justify-center">
                 <div className="w-[80%] ">
                   <Button label="Qui suis-je ?" to="qui-suis-je" />
                 </div>

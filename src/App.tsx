@@ -9,9 +9,9 @@ import { Footer } from "./components/Footer";
 
 export const App = () => {
   return (
-    <div className="bg-secondary min-h-screen font-poynter">
+    <div className="bg-secondary min-h-screen font-poynter flex flex-col">
       <Header />
-      <div className="pt-30">
+      <div className="pt-30 flex flex-col flex-grow">
         <Routes>
           <Route index element={<Home />} />
           <Route path="qui-suis-je" element={<Who />} />
