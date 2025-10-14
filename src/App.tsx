@@ -6,6 +6,7 @@ import { MyAccompaniment } from "./pages/MyAccompaniment";
 import { Book } from "./pages/Book";
 import { Contact } from "./pages/Contact";
 import { Footer } from "./components/Footer";
+import { MentionsLegales } from "./pages/MentionLegal";
 
 export const App = () => {
   return (
@@ -18,6 +19,7 @@ export const App = () => {
           <Route path="mes-accompagnements" element={<MyAccompaniment />} />
           <Route path="rendez-vous-tarifs" element={<Book />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="mention-legal" element={<MentionsLegales />} />
         </Routes>
       </div>
       <Footer />

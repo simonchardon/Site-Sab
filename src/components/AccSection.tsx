@@ -21,7 +21,7 @@ export const AccSection: React.FC<AccSectionProps> = ({
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        className=" flex items-center justify-between h-24 border-b-2 bg-primary lg:bg-none border-primary rounded-full w-full  cursor-pointer"
+        className=" flex items-center justify-between h-24 border-b-2 bg-primary lg:bg-secondary border-primary rounded-full w-full  cursor-pointer"
       >
         <div className="h-full flex items-center gap-6">
           <div className="h-full bg-primary flex justify-center items-center rounded-full text-3xl p-10 lg:px-20 text-secondary lg:min-w-md">

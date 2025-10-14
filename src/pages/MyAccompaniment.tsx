@@ -10,7 +10,7 @@ export const MyAccompaniment = () => {
             Je suis là pour vous accompagner sur ce chemin du mieux-être, grâce
             à divers outils naturels.
           </p>
-          <Button label="Prendre rendez vous" to="/book" />
+          <Button label="Prendre rendez vous" to="/contact" />
         </div>
       </div>
       <div className="bg-[url(/bg-plante.jpg)] bg-cover bg-center w-full flex-grow flex">

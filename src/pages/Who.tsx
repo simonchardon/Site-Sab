@@ -38,7 +38,7 @@ export const Who = () => {
             <div className="absolute bottom-[20%] right-[15%]">
               <Button
                 label="Prennez rendez-vous !"
-                to="/book"
+                to="/contact"
                 className="text-5xl"
               />
             </div>
