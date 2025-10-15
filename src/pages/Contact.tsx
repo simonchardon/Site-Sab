@@ -9,20 +9,20 @@ export const Contact = () => {
         <div className="flex-grow  flex justify-center my-8 lg:my-0 mx-3  ">
           <div className="flex flex-col items-center justify-center max-w-[470px]">
             <div>
-              <h4 className="text-5xl font-poynterDispNarrow font-semibold text-brownprimary">
+              <h4 className="text-4xl font-poynterDispNarrow font-semibold text-brownprimary">
                 Sabrina Monnot
               </h4>
-              <p className="mt-2 text-brownprimary/80  text-3xl">
+              <p className="mt-2 text-brownprimary/80  text-2xl">
                 Naturopathe et réflexologue
               </p>
               <div className="w-full mt-5 pb-10 flex flex-col gap-3 border-b-3 border-brownprimary">
-                <p className=" text-brownprimary/80 text-2xl ">
+                <p className=" text-brownprimary/80 text-xl ">
                   <span className="font-poynterDispNarrow text-3xl">
                     Adresse.
                   </span>{" "}
                   4 rue de la gare 25800 Valdahon
                 </p>
-                <p className=" text-brownprimary/80 text-2xl ">
+                <p className=" text-brownprimary/80 text-xl ">
                   <span className="font-poynterDispNarrow text-3xl">
                     Téléphone.
                   </span>{" "}
@@ -30,7 +30,7 @@ export const Contact = () => {
                 </p>
                 <a
                   href="mailto:alecoutedesmaux@outlook.com"
-                  className="text-brownprimary/80 text-2xl "
+                  className="text-brownprimary/80 text-xl "
                 >
                   <span className="font-poynterDispNarrow text-3xl">Mail.</span>{" "}
                   alecoutedesmaux@outlook.com
@@ -40,44 +40,44 @@ export const Contact = () => {
                 Horaires du cabinet
               </h4>
               <div className="w-full mt-2 pb-10 flex flex-col  border-b-3 border-brownprimary">
-                <p className="text-brownprimary/80 text-2xl">
-                  <span className="font-poynterDispNarrow text-3xl">
+                <p className="text-brownprimary/80 text-xl">
+                  <span className="font-poynterDispNarrow text-2xl">
                     Lundi.
                   </span>{" "}
                   09:00-19:00
                 </p>
-                <p className="text-brownprimary/80 text-2xl">
-                  <span className="font-poynterDispNarrow text-3xl">
+                <p className="text-brownprimary/80 text-xl">
+                  <span className="font-poynterDispNarrow text-2xl">
                     Mardi.
                   </span>{" "}
                   09:00-19:00
                 </p>
-                <p className="text-brownprimary/80 text-2xl">
-                  <span className="font-poynterDispNarrow text-3xl">
+                <p className="text-brownprimary/80 text-xl">
+                  <span className="font-poynterDispNarrow text-2xl">
                     Mercredi.
                   </span>{" "}
                   Fermé
                 </p>
-                <p className="text-brownprimary/80 text-2xl">
-                  <span className="font-poynterDispNarrow text-3xl">
+                <p className="text-brownprimary/80 text-xl">
+                  <span className="font-poynterDispNarrow text-2xl">
                     Jeudi.
                   </span>{" "}
                   09:00-19:00
                 </p>
-                <p className="text-brownprimary/80 text-2xl">
-                  <span className="font-poynterDispNarrow text-3xl">
+                <p className="text-brownprimary/80 text-xl">
+                  <span className="font-poynterDispNarrow text-2xl">
                     Vendredi.
                   </span>{" "}
                   09:00-19:00
                 </p>
-                <p className="text-brownprimary/80 text-2xl">
-                  <span className="font-poynterDispNarrow text-3xl">
+                <p className="text-brownprimary/80 text-xl">
+                  <span className="font-poynterDispNarrow text-2xl">
                     Samedi.
                   </span>{" "}
                   09:00-13:00
                 </p>
-                <p className="text-brownprimary/80 text-2xl">
-                  <span className="font-poynterDispNarrow text-3xl">
+                <p className="text-brownprimary/80 text-xl">
+                  <span className="font-poynterDispNarrow text-2xl">
                     Dimanche.
                   </span>{" "}
                   Fermé
@@ -96,7 +96,7 @@ export const Contact = () => {
                   />
                 </a>
 
-                <p className="text-4xl font-poynterDispNarrow text-brownprimary/80">
+                <p className="text-3xl font-poynterDispNarrow text-brownprimary/80">
                   a_lecoute_des_maux_3
                 </p>
               </div>
