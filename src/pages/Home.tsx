@@ -65,7 +65,12 @@ export const Home = () => {
             </div>
           </div>
           <div className="flex-grow max-w-[55%] h-[800px] hidden lg:block w-4/6 bg-[url(/home.jpg)] bg-cover bg-center image-triangle relative">
-            <div className="absolute bottom-[20%] right-[15%]">
+            <img
+              src="/flower-secondary.svg"
+              alt=""
+              className="absolute top-4 -right-12 rotate-180 h-48"
+            />
+            <div className="absolute bottom-[20%] right-[25%] ">
               <Button
                 label="Prennez rendez-vous !"
                 to="/contact"
@@ -106,7 +111,12 @@ export const Home = () => {
           </div>
         </div>
       </div>
-      <div className="bg-secondary flex justify-center mb-24">
+      <div className="bg-secondary flex justify-center mb-24 relative ">
+        <img
+          src="/flower-primary.svg"
+          alt=""
+          className="absolute -bottom-30 -left-16 z-20  fill-secondary h-48 hidden lg:block"
+        />
         <div className="mt-12 min-w-[80%] max-w-[80%] grid grid-cols-1 lg:grid-cols-2 gap-32">
           <div className="flex flex-col gap-6">
             <h4 className="font-poynterDispNarrow text-5xl text-primary font-semibold">
@@ -114,13 +124,18 @@ export const Home = () => {
             </h4>
             <div className="relative h-[400px] bg-[url(/sab.jpg)] bg-cover bg-center ">
               <div className="inset-x-0 absolute -bottom-6 flex justify-center">
-                <div className="w-[80%] ">
+                <div className="w-[80%] z-50 ">
                   <Button label="Qui suis-je ?" to="qui-suis-je" />
                 </div>
               </div>
             </div>
           </div>
-          <div className="flex flex-col gap-6">
+          <div className="flex flex-col gap-6 relative">
+            <img
+              src="/flower-primary.svg"
+              alt=""
+              className="absolute -bottom-64  -right-30 z-20  h-48 -rotate-90 hidden lg:block"
+            />
             <h4 className="font-poynterDispNarrow text-5xl text-primary font-semibold">
               Mon rôle de naturopathe
             </h4>

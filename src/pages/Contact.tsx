@@ -1,12 +1,17 @@
-import { faFacebook, faInstagram } from "@fortawesome/free-brands-svg-icons";
+import { faInstagram } from "@fortawesome/free-brands-svg-icons";
 import type { IconDefinition } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 export const Contact = () => {
   return (
-    <div className="flex flex-grow">
+    <div className="flex flex-grow relative">
+      <img
+        src="/flower-brown.svg"
+        alt=""
+        className="absolute top-4 left-1/3 rotate-90 h-48 z-30 hidden lg:block"
+      />
       <div className=" flex flex-grow  bg-[url(/Logo secondary.png)]">
-        <div className="flex-grow  flex justify-center my-8 lg:my-0 mx-3  ">
+        <div className="flex-grow  flex justify-center my-8  mx-3  ">
           <div className="flex flex-col items-center justify-center max-w-[470px]">
             <div>
               <h4 className="text-4xl font-poynterDispNarrow font-semibold text-brownprimary">
@@ -103,7 +108,13 @@ export const Contact = () => {
             </div>
           </div>
         </div>
-        <div className="flex-grow max-w-[55%] h-full hidden lg:block w-4/6 bg-[url(/sab.jpg)] bg-cover bg-center image-triangle relative"></div>
+        <div className="flex-grow max-w-[55%] h-full hidden lg:block w-4/6 bg-[url(/sab.jpg)] bg-cover bg-center image-triangle relative">
+          <img
+            src="/flower-brown.svg"
+            alt=""
+            className="absolute top-4 -right-12 rotate-180 h-48"
+          />
+        </div>
       </div>
     </div>
   );

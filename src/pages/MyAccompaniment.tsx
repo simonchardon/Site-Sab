@@ -13,7 +13,17 @@ export const MyAccompaniment = () => {
           <Button label="Prendre rendez vous" to="/contact" />
         </div>
       </div>
-      <div className="bg-[url(/bg-plante.jpg)] bg-cover bg-center w-full flex-grow flex">
+      <div className="bg-[url(/bg-plante.jpg)] bg-cover bg-center w-full flex-grow flex relative">
+        <img
+          src="/flower-primary.svg"
+          alt=""
+          className="absolute -top-30 -right-16 z-20 -rotate-90 fill-secondary h-48 hidden lg:block"
+        />
+        <img
+          src="/flower-primary.svg"
+          alt=""
+          className="absolute bottom-30 -left-16 z-20  fill-secondary h-48 hidden lg:block"
+        />
         <div className="flex-grow backdrop-blur bg-black/30 flex flex-col items-center gap-5 py-10">
           <AccSection
             title="Naturopathie"

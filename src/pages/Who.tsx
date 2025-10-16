@@ -3,7 +3,12 @@ import { Button } from "../components/Button";
 export const Who = () => {
   return (
     <div className="w-full">
-      <div className="flex ">
+      <div className="flex relative ">
+        <img
+          src="/flower-brown.svg"
+          alt=""
+          className="absolute bottom-0 left-2/5 z-20 h-48 -rotate-90  hidden lg:block"
+        />
         <div className=" flex flex-grow  bg-[url(/Logo secondary.png)]">
           <div className="flex-grow  flex justify-center my-8 lg:my-0 mx-3  ">
             <div className="flex flex-col items-center justify-center max-w-[470px]">
@@ -35,6 +40,11 @@ export const Who = () => {
             </div>
           </div>
           <div className="flex-grow max-w-[55%] h-[800px] hidden lg:block w-4/6 bg-[url(/sab.jpg)] bg-cover bg-center image-triangle relative">
+            <img
+              src="/flower-brown.svg"
+              alt=""
+              className="absolute top-4 -right-12 rotate-180 h-48"
+            />
             <div className="absolute bottom-[20%] right-[15%]">
               <Button
                 label="Prennez rendez-vous !"
@@ -54,7 +64,12 @@ export const Who = () => {
           <p className="text-end text-xl">Confucius</p>
         </div>
       </div>
-      <div className="bg-brownsecondary w-full  flex  justify-center">
+      <div className="bg-brownsecondary w-full  flex  justify-center relative">
+        <img
+          src="/flower-secondary.svg"
+          alt=""
+          className="absolute -bottom-0 -right-16 z-20 -rotate-90 fill-secondary h-48 hidden lg:block"
+        />
         <div className="flex flex-grow flex-col  items-center max-w-[80%]">
           <div className="flex flex-col lg:flex-row gap-5 w-full  items-center  justify-between py-10 border-b-2 border-secondary">
             <h4 className="font-poynterDispNarrow font-bold text-4xl  text-secondary">

@@ -5,8 +5,8 @@ import { NavLink } from "react-router";
 
 export const Footer = () => {
   return (
-    <footer className="bg-primary w-full h-30 flex flex-col lg:flex-row items-center justify-around">
-      <div className="flex  items-center gap-3">
+    <footer className="bg-primary w-full h-30 flex flex-col lg:flex-row items-center justify-around relative lg:pr-48">
+      <div className="flex  items-center gap-3 z50">
         <p className="text-secondary text-3xl font-poynterDispNarrow">
           Retrouvez moi sur les réseaux:
         </p>

@@ -10,7 +10,7 @@ import { MentionsLegales } from "./pages/MentionLegal";
 
 export const App = () => {
   return (
-    <div className="bg-secondary min-h-screen font-poynter flex flex-col">
+    <div className="bg-secondary min-h-screen font-poynter flex flex-col overflow-hidden">
       <Header />
       <div className="pt-30 flex flex-col flex-grow">
         <Routes>
