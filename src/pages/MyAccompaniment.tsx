@@ -5,12 +5,12 @@ export const MyAccompaniment = () => {
   return (
     <div className="flex flex-col flex-grow">
       <div className="flex items-center justify-center ">
-        <div className="flex flex-col lg:flex-row items-center justify-between  w-full lg:w-[70%] mt-8 lg:h-40 gap-10 p-5 lg:p-0">
+        <div className="flex flex-col lg:flex-row items-center justify-between  w-full lg:w-[70%] lg:mt-8 lg:h-40 gap-10 p-5 lg:p-0">
           <p className="text-3xl text-primary font-poynterDispNarrow lg:max-w-[50%]">
             Je suis là pour vous accompagner sur ce chemin du mieux-être, grâce
             à divers outils naturels.
           </p>
-          <Button label="Prendre rendez vous" to="/contact" />
+          <Button label="Prendre rendez-vous" to="/contact" />
         </div>
       </div>
       <div className="bg-[url(/bg-plante.jpg)] bg-cover bg-center w-full flex-grow flex relative">
@@ -53,24 +53,24 @@ export const MyAccompaniment = () => {
                 </p>
                 <p className="text-xl">
                   Le naturopathe agit comme un éducateur de santé, dont le rôle
-                  est de vous guider, vous informer, et vous accompagner vers un
+                  est de vous guider, vous informer et vous accompagner vers un
                   mode de vie plus sain, plus conscient, plus aligné.
                 </p>
               </div>
-              <div className="min-h-40 bg-primary/55 text-secondary flex flex-col items-center  justify-center">
+              <div className="min-h-40 bg-primary/55 text-secondary flex flex-col items-center justify-center">
                 <div className="max-w-[80%] my-5">
                   <p className="text-3xl font-poynterDisp font-semibold">
-                    «Que ton alimentation soit ta première médecine»
+                    « Que ton alimentation soit ta première médecine »
                   </p>
                   <p className="text-end text-xl">Hippocrate</p>
                 </div>
               </div>
-              <div className="p-10 text-primary flex flex-col gap-10 max-w-[70%]">
+              <div className="p-10 text-primary flex flex-col gap-10 lg:max-w-[70%]">
                 <p className="text-3xl lg:text-5xl font-bold">
-                  Les 5 piliers de la Naturopathie :
+                  Les 5 piliers de la naturopathie :
                 </p>
                 <div>
-                  <p className="text-2xl font-bold"> Le Vitalisme</p>
+                  <p className="text-2xl font-bold"> Le vitalisme</p>
                   <p className="text-xl">
                     La croyance en une force vitale présente en chacun de nous,
                     capable de maintenir ou de rétablir la santé si elle est
@@ -78,40 +78,40 @@ export const MyAccompaniment = () => {
                   </p>
                 </div>
                 <div>
-                  <p className="text-2xl font-bold"> Le Causalisme</p>
+                  <p className="text-2xl font-bold"> Le causalisme</p>
                   <p className="text-xl">
                     Il s’agit de chercher la cause profonde d’un déséquilibre
                     plutôt que de simplement masquer les symptômes.
                   </p>
                 </div>
                 <div>
-                  <p className="text-2xl font-bold"> L’Hygiénisme</p>
+                  <p className="text-2xl font-bold"> L’hygiénisme</p>
                   <p className="text-xl">
                     C’est l’art de vivre en accord avec la nature : bien manger,
-                    bien respirer, bien dormir, bien penser... L’hygiène de vie
+                    bien respirer, bien dormir, bien penser… L’hygiène de vie
                     devient un outil de transformation.
                   </p>
                 </div>
                 <div>
-                  <p className="text-2xl font-bold"> L’Humorisme</p>
+                  <p className="text-2xl font-bold"> L’humorisme</p>
                   <p className="text-xl">
                     La santé repose sur la qualité des liquides du corps (sang,
-                    lymphe, liquides cellulaires). Lorsque ces "humeurs" sont
+                    lymphe, liquides cellulaires). Lorsque ces « humeurs » sont
                     surchargées de toxines, le corps ne peut plus fonctionner de
                     manière optimale.
                   </p>
                 </div>
                 <div>
-                  <p className="text-2xl font-bold"> L’Holisme</p>
+                  <p className="text-2xl font-bold"> L’holisme</p>
                   <p className="text-xl">
                     Chaque personne est considérée dans sa globalité : physique,
                     mentale, émotionnelle, énergétique, environnementale et
                     socioculturelle. C’est cette vision complète qui permet un
-                    accompagnement sur-mesure.
+                    accompagnement sur mesure.
                   </p>
                 </div>
               </div>
-              <div className="min-h-40 bg-primary/55 text-secondary flex flex-col items-center  justify-center">
+              <div className="min-h-40 bg-primary/55 text-secondary flex flex-col items-center justify-center">
                 <div className="max-w-[80%] my-5">
                   <p className="text-3xl font-poynterDisp font-semibold text-center">
                     L’approche naturopathique s’inspire des principes
@@ -119,9 +119,9 @@ export const MyAccompaniment = () => {
                   </p>
                 </div>
               </div>
-              <div className="p-10 text-primary flex flex-col gap-4 max-w-[70%]">
+              <div className="p-10 text-primary flex flex-col gap-4 ">
                 <p className="text-3xl lg:text-5xl font-bold mb-6">
-                  Les 5 piliers de la Naturopathie :
+                  Les troubles pouvant être accompagnés :
                 </p>
                 <p className="text-xl">
                   <span className="text-2xl font-bold">
@@ -177,23 +177,23 @@ export const MyAccompaniment = () => {
                   vie.
                 </p>
               </div>
-              <div className="min-h-40 bg-primary/55 text-secondary flex flex-col items-center  justify-center">
+              <div className="min-h-40 bg-primary/55 text-secondary flex flex-col items-center justify-center">
                 <div className="max-w-[80%] my-5">
                   <p className="text-3xl font-poynterDisp font-semibold text-center">
-                    Mon objectif, vous aider à devenir acteur de votre santé, à
-                    mieux comprendre votre corps, et à retrouver un équilibre
+                    Mon objectif : vous aider à devenir acteur de votre santé, à
+                    mieux comprendre votre corps et à retrouver un équilibre
                     durable.
                   </p>
                 </div>
               </div>
               <div className="p-10 text-primary flex flex-col gap-4 ">
                 <p className="text-3xl lg:text-5xl font-bold mb-6">
-                  Mon accompagnement en naturopathie:
+                  Mon accompagnement en naturopathie :
                 </p>
                 <p className="text-xl">
                   Lors de nos séances, je vous propose un bilan complet et vous
                   guide pas à pas avec des outils naturels adaptés à votre
-                  rythme et vos besoins :
+                  rythme et à vos besoins :
                 </p>
                 <p className="text-xl">
                   <span className="text-2xl font-bold">
@@ -210,7 +210,7 @@ export const MyAccompaniment = () => {
                   <span className="text-2xl font-bold">
                     Utilisation de plantes :
                   </span>{" "}
-                  phytologie, aromathérapie.
+                  phytothérapie, aromathérapie.
                 </p>
                 <p className="text-xl">
                   <span className="text-2xl font-bold">
@@ -223,18 +223,19 @@ export const MyAccompaniment = () => {
                   mouvement, respiration, hygiène de vie globale.
                 </p>
               </div>
-              <div className="min-h-40 bg-primary/55 text-secondary flex flex-col items-center  justify-center">
+              <div className="min-h-40 bg-primary/55 text-secondary flex flex-col items-center justify-center">
                 <div className="max-w-[80%] my-5">
                   <p className="text-2xl font-poynterDisp font-semibold text-center">
-                    <span className="font-bold">Important:</span> Les séances de
-                    naturopathie ne se substituent pas à un suivi médical. Un
+                    <span className="font-bold">Important :</span> Les séances
+                    de naturopathie ne se substituent pas à un suivi médical. Un
                     naturopathe ne pose pas de diagnostic, ne prescrit pas de
-                    traitement, et ne modifie jamais une prescription médicale.
+                    traitement et ne modifie jamais une prescription médicale.
                   </p>
                 </div>
               </div>
             </div>
           </AccSection>
+
           <AccSection
             title="Drainage lymphatique"
             description="L’équilibre immunitaire en douceur"
@@ -295,7 +296,7 @@ export const MyAccompaniment = () => {
                   entière.
                 </p>
               </div>
-              <div className="p-10 text-primary flex flex-col gap-4 max-w-[70%]">
+              <div className="p-10 text-primary flex flex-col gap-4 lg:max-w-[70%]">
                 <p className="text-3xl lg:text-5xl font-bold mb-6">
                   Les bienfaits du drainage lymphatique
                 </p>
@@ -358,7 +359,7 @@ export const MyAccompaniment = () => {
                   <p className="text-end text-xl">Hippocrate</p>
                 </div>
               </div>
-              <div className="p-10 text-primary flex flex-col gap-4 max-w-[70%]">
+              <div className="p-10 text-primary flex flex-col gap-4 lg:max-w-[70%]">
                 <p className="text-3xl lg:text-5xl font-bold mb-6">
                   Les contre-indications
                 </p>
@@ -474,7 +475,7 @@ export const MyAccompaniment = () => {
                   <p className="text-end text-xl">Eunice D. Ingham</p>
                 </div>
               </div>
-              <div className="p-10 text-primary flex flex-col gap-4 max-w-[70%]">
+              <div className="p-10 text-primary flex flex-col gap-4 lg:max-w-[70%]">
                 <p className="text-3xl lg:text-5xl font-bold mb-6">
                   Les bienfaits de la réflexologie plantaire{" "}
                 </p>
@@ -517,7 +518,7 @@ export const MyAccompaniment = () => {
                   <p className="text-end text-xl">Audre Lorde</p>
                 </div>
               </div>
-              <div className="p-10 text-primary flex flex-col gap-4 max-w-[70%]">
+              <div className="p-10 text-primary flex flex-col gap-4 lg:max-w-[70%]">
                 <p className="text-3xl lg:text-5xl font-bold mb-6">
                   Les contre-indications{" "}
                 </p>
@@ -568,6 +569,7 @@ export const MyAccompaniment = () => {
               </div>
             </div>
           </AccSection>
+
           <p className="text-xl lg:text-3xl text-secondary mt-10 italic text-center">
             Selon vos besoins, d’autres approches peuvent être intégrées pour un
             accompagnement sur mesure.

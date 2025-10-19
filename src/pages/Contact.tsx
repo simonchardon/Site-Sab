@@ -10,80 +10,82 @@ export const Contact = () => {
         alt=""
         className="absolute top-4 left-1/3 rotate-90 h-48 z-30 hidden lg:block"
       />
-      <div className=" flex flex-grow  bg-[url(/Logo secondary.png)]">
-        <div className="flex-grow  flex justify-center my-8  mx-3  ">
+      <div className="flex flex-grow bg-[url(/Logo secondary.png)]">
+        <div className="flex-grow flex justify-center my-8 mx-3">
           <div className="flex flex-col items-center justify-center max-w-[470px]">
             <div>
               <h4 className="text-4xl font-poynterDispNarrow font-semibold text-brownprimary">
                 Sabrina Monnot
               </h4>
-              <p className="mt-2 text-brownprimary/80  text-2xl">
+              <p className="mt-2 text-brownprimary/80 text-2xl">
                 Naturopathe et réflexologue
               </p>
               <div className="w-full mt-5 pb-10 flex flex-col gap-3 border-b-3 border-brownprimary">
-                <p className=" text-brownprimary/80 text-xl ">
+                <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-3xl">
-                    Adresse.
+                    Adresse :
                   </span>{" "}
-                  4 rue de la gare 25800 Valdahon
+                  4, rue de la Gare – 25800 Valdahon
                 </p>
-                <p className=" text-brownprimary/80 text-xl ">
+                <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-3xl">
-                    Téléphone.
+                    Téléphone :
                   </span>{" "}
-                  06.99.69.81.83
+                  06 99 69 81 83
                 </p>
                 <a
                   href="mailto:alecoutedesmaux@outlook.com"
-                  className="text-brownprimary/80 text-xl "
+                  className="text-brownprimary/80 text-xl"
                 >
-                  <span className="font-poynterDispNarrow text-3xl">Mail.</span>{" "}
+                  <span className="font-poynterDispNarrow text-3xl">
+                    Mail :
+                  </span>{" "}
                   alecoutedesmaux@outlook.com
                 </a>
               </div>
               <h4 className="mt-5 text-3xl font-semibold text-brownprimary/80 italic">
                 Horaires du cabinet
               </h4>
-              <div className="w-full mt-2 pb-10 flex flex-col  border-b-3 border-brownprimary">
+              <div className="w-full mt-2 pb-10 flex flex-col border-b-3 border-brownprimary">
                 <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-2xl">
-                    Lundi.
+                    Lundi :
                   </span>{" "}
-                  09:00-19:00
+                  09h00 – 19h00
                 </p>
                 <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-2xl">
-                    Mardi.
+                    Mardi :
                   </span>{" "}
-                  09:00-19:00
+                  09h00 – 19h00
                 </p>
                 <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-2xl">
-                    Mercredi.
+                    Mercredi :
                   </span>{" "}
                   Fermé
                 </p>
                 <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-2xl">
-                    Jeudi.
+                    Jeudi :
                   </span>{" "}
-                  09:00-19:00
+                  09h00 – 19h00
                 </p>
                 <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-2xl">
-                    Vendredi.
+                    Vendredi :
                   </span>{" "}
-                  09:00-19:00
+                  09h00 – 19h00
                 </p>
                 <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-2xl">
-                    Samedi.
+                    Samedi :
                   </span>{" "}
-                  09:00-13:00
+                  09h00 – 13h00
                 </p>
                 <p className="text-brownprimary/80 text-xl">
                   <span className="font-poynterDispNarrow text-2xl">
-                    Dimanche.
+                    Dimanche :
                   </span>{" "}
                   Fermé
                 </p>
@@ -108,7 +110,7 @@ export const Contact = () => {
             </div>
           </div>
         </div>
-        <div className="flex-grow max-w-[55%] h-full hidden lg:block w-4/6 bg-[url(/sab.jpg)] bg-cover bg-center image-triangle relative">
+        <div className="flex-grow max-w-[55%] h-full hidden lg:block w-4/6 bg-[url(/table.jpeg)] bg-cover bg-center image-triangle relative">
           <img
             src="/flower-brown.svg"
             alt=""

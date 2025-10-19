@@ -17,7 +17,7 @@ export const AccSection: React.FC<AccSectionProps> = ({
   const [open, setOpen] = useState<boolean>(false);
 
   return (
-    <div className="bg-secondary w-[80%] rounded-[50px] border-2 border-primary overflow-hidden">
+    <div className="bg-secondary w-[95%] lg:w-[80%] rounded-[50px] border-2 border-primary overflow-hidden">
       <button
         type="button"
         onClick={() => setOpen(!open)}

@@ -29,7 +29,7 @@ export const Who = () => {
                   Après plusieurs années passées dans le secteur industriel,
                   j’ai ressenti le besoin de donner un nouveau sens à ma vie
                   professionnelle. J’ai choisi de créer un espace où l’écoute,
-                  la bienveillance et la présence à l’instant sont essentiels.
+                  la bienveillance et la présence à l’instant sont essentielles.
                 </p>
                 <p className="mt-5 text-brownprimary/80 text-xl">
                   Un lieu d’échange et d’accompagnement, où je peux transmettre
@@ -47,7 +47,7 @@ export const Who = () => {
             />
             <div className="absolute bottom-[20%] right-[15%]">
               <Button
-                label="Prennez rendez-vous !"
+                label="Prenez rendez-vous !"
                 to="/contact"
                 className="text-5xl"
               />
@@ -79,7 +79,7 @@ export const Who = () => {
             <Button to="/mes-accompagnements" label="Mes accompagnements" />
           </div>
           <div className=" py-10 grid grid-cols-1 lg:grid-cols-2 gap-3 border-b-2 border-secondary">
-            <div className="w-[80%]">
+            <div className="lg:w-[80%]">
               <p className="text-2xl text-secondary font-poynterDispNarrow mb-6">
                 Mon point de vue est que la naturopathie permet d’apprendre à
                 mieux se connaître.
@@ -90,8 +90,8 @@ export const Who = () => {
                 bon ou mauvais.
               </p>
               <p className="text-xl text-secondary ">
-                Bien entendu, cela peut demander du temps et surtout de
-                d’investissement personnel.
+                Bien entendu, cela peut demander du temps et surtout un
+                investissement personnel.
               </p>
             </div>
             <div className="w-[80%]">
@@ -111,7 +111,7 @@ export const Who = () => {
           <div className="max-w-[80%] my-5">
             <p className="text-2xl font-poynterDisp font-semibold text-secondary">
               Mais c’est vous qui serez acteur de votre vie, vous qui
-              travaillerez à garder ou retrouver l’énergie et le bien être !
+              travaillerez à garder ou retrouver l’énergie et le bien-être !
             </p>
           </div>
         </div>

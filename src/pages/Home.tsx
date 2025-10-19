@@ -5,7 +5,7 @@ const infos = [
   {
     title: " L’alimentation",
     description:
-      "Premier aspect sur lequel il est important de travailler pour garder ou retrouver la santé.",
+      "Premier aspect sur lequel il est important de travailler pour maintenir ou retrouver la santé.",
   },
   {
     title: " Le mouvement",
@@ -15,15 +15,15 @@ const infos = [
   {
     title: " La gestion du stress et des émotions",
     description:
-      "Grâce à des techniques comme la cohérence cardiaque, la sophrologie ou la méditation, vous apprenez à mieux gérer le stress et à retrouver votre calme intérieur.",
+      "Grâce à des techniques telles que la cohérence cardiaque, la sophrologie ou la méditation, vous apprenez à mieux gérer le stress et à retrouver votre calme intérieur.",
   },
   {
-    title: " La Phytologie",
+    title: " La phytologie",
     description:
-      "Les plantes offrent un soutien naturel et efficace pour accompagner le corps dans ses besoins. (infusions, huiles essentielles…)",
+      "Les plantes offrent un soutien naturel et efficace pour accompagner le corps dans ses besoins (infusions, huiles essentielles…).",
   },
   {
-    title: " Les techniques reflexes",
+    title: " Les techniques réflexes",
     description:
       "La réflexologie plantaire agit par pressions sur des zones spécifiques des pieds pour rétablir l’équilibre du corps et apaiser les tensions.",
   },
@@ -39,7 +39,7 @@ export const Home = () => {
     <div className="w-full">
       <div className="flex ">
         <div className=" flex flex-grow  bg-[url(/Logo secondary.png)]">
-          <div className="flex-grow  flex justify-center my-8 lg:my-0 mx-3  ">
+          <div className="flex-grow  flex justify-center  mx-3  ">
             <div className="flex flex-col items-center justify-center max-w-[470px]">
               <img src="/Logo main.png" alt="" />
               <p className="mt-5 text-primary text-2xl">
@@ -50,12 +50,13 @@ export const Home = () => {
                 , pour retrouver équilibre et bien-être durable.
               </p>
               <p className="mt-5 text-primary/80 text-xl ">
-                La naturopathie n'a rien de magique, c’est un art de vivre, une
-                hygiène de vie qui demande volonté, assiduité, soif d’apprendre.
+                La naturopathie n’a rien de magique : c’est un art de vivre, une
+                hygiène de vie qui demande de la volonté, de l’assiduité et une
+                soif d’apprendre.
               </p>
               <p className="mt-5 text-primary/80 text-xl">
                 C'est faire le choix, au quotidien, de prendre soin de son
-                corps, de son esprit de ses émotions, de les nourrir de
+                corps, de son esprit, de ses émotions, de les nourrir de
                 l’essentiel.
               </p>
               <p className="mt-5 text-primary/80 text-xl">
@@ -72,7 +73,7 @@ export const Home = () => {
             />
             <div className="absolute bottom-[20%] right-[25%] ">
               <Button
-                label="Prennez rendez-vous !"
+                label="Prenez rendez-vous !"
                 to="/contact"
                 className="text-5xl"
               />
@@ -122,9 +123,9 @@ export const Home = () => {
             <h4 className="font-poynterDispNarrow text-5xl text-primary font-semibold">
               Sabrina Monnot
             </h4>
-            <div className="relative h-[400px] bg-[url(/sab.jpg)] bg-cover bg-center ">
+            <div className="relative h-[400px] bg-[url(/bureau.jpeg)] bg-cover bg-center ">
               <div className="inset-x-0 absolute -bottom-6 flex justify-center">
-                <div className="w-[80%] z-50 ">
+                <div className="w-[80%] z-40 ">
                   <Button label="Qui suis-je ?" to="qui-suis-je" />
                 </div>
               </div>

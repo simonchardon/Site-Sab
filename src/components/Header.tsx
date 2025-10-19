@@ -9,13 +9,13 @@ export const Header = () => {
 
   return (
     <header className="w-full bg-primary fixed z-50">
-      <div className="h-30 lg:h-36  flex items-center px-5 justify-between">
+      <div className="h-24 lg:h-36  flex items-center px-5 justify-between">
         <NavLink to="/">
           <div className="flex items-center ">
             <img
               src="/Logo header.png"
               alt=""
-              className="sm:border-r-2 border-text-secondary pr-4 mr-4 w-24 lg:w-28 "
+              className="sm:border-r-2 border-text-secondary pr-4 mr-4 w-18 lg:w-28 "
             />
             <h1 className="font-poynterDispNarrow pb-1 hidden sm:block text-6xl text-text-secondary">
               à l’écoute des maux
