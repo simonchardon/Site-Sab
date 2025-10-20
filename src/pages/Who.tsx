@@ -39,7 +39,7 @@ export const Who = () => {
               </div>
             </div>
           </div>
-          <div className="flex-grow max-w-[55%] h-[800px] hidden lg:block w-4/6 bg-[url(/sab.jpg)] bg-cover bg-center image-triangle relative">
+          <div className="flex-grow max-w-[55%] h-[800px] hidden lg:block w-4/6 bg-[url(/table.jpeg)] bg-cover bg-center image-triangle relative">
             <img
               src="/flower-brown.svg"
               alt=""
