@@ -4,7 +4,7 @@ import { Header } from "./components/Header";
 import { Home } from "./pages/Home";
 import { Who } from "./pages/Who";
 import { MyAccompaniment } from "./pages/MyAccompaniment";
-import { Book } from "./pages/Book";
+import { Tarifs } from "./pages/Tarifs";
 import { Contact } from "./pages/Contact";
 import { Footer } from "./components/Footer";
 import { MentionsLegales } from "./pages/MentionLegal";
@@ -29,7 +29,7 @@ export const App = () => {
           <Route index element={<Home />} />
           <Route path="qui-suis-je" element={<Who />} />
           <Route path="mes-accompagnements" element={<MyAccompaniment />} />
-          <Route path="rendez-vous-tarifs" element={<Book />} />
+          <Route path="tarifs" element={<Tarifs />} />
           <Route path="contact" element={<Contact />} />
           <Route path="mention-legal" element={<MentionsLegales />} />
         </Routes>

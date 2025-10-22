@@ -151,6 +151,10 @@ export const Home = () => {
                   avec des méthodes naturelles, vers plus de vitalité et un mode
                   de vie équilibré.
                 </p>
+                <p className="text-primary text-xl">
+                  C’est ensemble que nous trouverons les clés de votre bien
+                  être.
+                </p>
               </div>
               <div>
                 <p className="text-primary text-3xl font-poynterDispNarrow">
