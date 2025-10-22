@@ -9,9 +9,9 @@ export const Who = () => {
           alt=""
           className="absolute bottom-0 left-2/5 z-20 h-48 -rotate-90  hidden lg:block"
         />
-        <div className=" flex flex-grow  bg-[url(/Logo secondary.png)]">
+        <div className=" flex flex-col lg:flex-row flex-grow  bg-[url(/Logo secondary.png)]">
           <div className="flex-grow  flex justify-center my-8 lg:my-0 mx-3  ">
-            <div className="flex flex-col items-center justify-center max-w-[470px]">
+            <div className="flex flex-col items-center justify-center max-w-[80%] lg:max-w-[470px]">
               <div>
                 <h4 className="text-5xl font-poynterDispNarrow font-semibold text-brownprimary">
                   Sabrina Monnot
@@ -39,18 +39,22 @@ export const Who = () => {
               </div>
             </div>
           </div>
-          <div className="flex-grow max-w-[55%] h-[800px] hidden lg:block w-4/6 bg-[url(/table.jpeg)] bg-cover bg-center image-triangle relative">
+          <div className="mb-20 lg:mb-0 flex-grow lg:max-w-[55%] h-[300px] sm:h-[500px] lg:h-[800px] flex lg:w-4/6   relative items-center justify-around">
             <img
               src="/flower-brown.svg"
               alt=""
-              className="absolute top-4 -right-12 rotate-180 h-48"
+              className="hidden lg:block absolute top-4 -right-12 rotate-180 h-48"
             />
-            <div className="absolute bottom-[20%] right-[15%]">
-              <Button
-                label="Prenez rendez-vous !"
-                to="/contact"
-                className="text-5xl"
-              />
+            <div className="w-[80%] lg:max-w-[55%] h-full lg:h-[600px]  lg:w-4/6 bg-[url(/sab.jpeg)]  bg-cover bg-center  relative">
+              <div className="inset-x-0 absolute -bottom-6 flex justify-center">
+                <div className="w-[80%] z-40 ">
+                  <Button
+                    label="Prenez rendez-vous !"
+                    to="/contact"
+                    className="2xl:text-5xl lg:text-3xl text-2xl"
+                  />
+                </div>
+              </div>
             </div>
           </div>
         </div>

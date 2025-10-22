@@ -496,7 +496,7 @@ export const MyAccompaniment = () => {
 								</div>
 								<div>
 									<p className="text-2xl font-bold">
-										 Détente profonde et lâcher-prise
+										 Régulation du système nerveux central
 									</p>
 								</div>
 								<div>

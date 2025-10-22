@@ -123,7 +123,7 @@ export const Home = () => {
             <h4 className="font-poynterDispNarrow text-5xl text-primary font-semibold">
               Sabrina Monnot
             </h4>
-            <div className="relative h-[400px] bg-[url(/bureau.jpeg)] bg-cover bg-center ">
+            <div className="relative h-[400px] bg-[url(/keys.jpeg)] bg-cover bg-center ">
               <div className="inset-x-0 absolute -bottom-6 flex justify-center">
                 <div className="w-[80%] z-40 ">
                   <Button label="Qui suis-je ?" to="qui-suis-je" />
