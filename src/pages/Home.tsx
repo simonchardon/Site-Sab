@@ -147,7 +147,7 @@ export const Home = () => {
                 </p>
                 <p className="text-primary text-xl">
                   J’accompagne celles et ceux qui souhaitent comprendre
-                  l’origine de leurs troubles et devenir acteurs de leur santé
+                  l’origine de leurs troubles et devenir acteur de leur santé
                   avec des méthodes naturelles, vers plus de vitalité et un mode
                   de vie équilibré.
                 </p>
