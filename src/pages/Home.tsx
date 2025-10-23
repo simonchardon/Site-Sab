@@ -40,28 +40,28 @@ export const Home = () => {
       <div className="flex ">
         <div className=" flex flex-grow  bg-[url(/Logo secondary.png)]">
           <div className="flex-grow  flex justify-center  mx-3  ">
-            <div className="flex flex-col items-center justify-center max-w-[470px]">
+            <div className="flex flex-col items-center justify-center max-w-[550px]">
               <img src="/Logo main.png" alt="" />
               <p className="mt-5 text-primary text-2xl">
-                Vous accompagne avec des méthodes naturelles en{" "}
-                <span className="font-bold">
-                  naturopathie, réflexologie plantaire et drainage lymphatique
-                </span>
-                , pour retrouver équilibre et bien-être durable.
+                Je vous accueille avec douceur, écoute et bienveillance dans un
+                espace où vous pourrez prendre un temps pour vous, en toute
+                confiance. Je vous accompagne grâce à la
+                <span className="font-bold"> naturopathie</span>, une approche
+                globale qui aide le corps à retrouver son équilibre de façon
+                naturelle.
               </p>
               <p className="mt-5 text-primary/80 text-xl ">
-                La naturopathie n’a rien de magique : c’est un art de vivre, une
-                hygiène de vie qui demande de la volonté, de l’assiduité et une
-                soif d’apprendre.
+                À travers des méthodes douces telles que l’alimentation, la
+                respiration ou la gestion du stress, je vous guide vers plus de
+                vitalité, d’harmonie et de sérénité au quotidien.
               </p>
               <p className="mt-5 text-primary/80 text-xl">
-                C'est faire le choix, au quotidien, de prendre soin de son
-                corps, de son esprit, de ses émotions, de les nourrir de
-                l’essentiel.
+                Chaque accompagnement est construit sur mesure, dans le respect
+                de votre rythme, de vos besoins et de votre unicité.
               </p>
-              <p className="mt-5 text-primary/80 text-xl">
-                Le naturopathe propose alors des solutions naturelles, des
-                outils qu'il adapte à chacun.
+              <p className="mt-5 mb-5 text-primary/80 text-xl">
+                Prendre soin de soi n’est pas un luxe, c’est un premier pas vers
+                un mieux-être durable.
               </p>
             </div>
           </div>
@@ -123,7 +123,7 @@ export const Home = () => {
             <h4 className="font-poynterDispNarrow text-5xl text-primary font-semibold">
               Sabrina Monnot
             </h4>
-            <div className="relative h-[400px] bg-[url(/keys.jpeg)] bg-cover bg-center ">
+            <div className="relative min-h-[400px] h-full bg-[url(/keys.jpeg)] bg-cover bg-center ">
               <div className="inset-x-0 absolute -bottom-6 flex justify-center">
                 <div className="w-[80%] z-40 ">
                   <Button label="Qui suis-je ?" to="qui-suis-je" />
@@ -140,7 +140,7 @@ export const Home = () => {
             <h4 className="font-poynterDispNarrow text-5xl text-primary font-semibold">
               Mon rôle de naturopathe
             </h4>
-            <div className="lg:border-y border-primary h-[400px] flex flex-col justify-center gap-10">
+            <div className="lg:border-y border-primary min-h-[400px] py-5 flex flex-col justify-center gap-10">
               <div>
                 <p className="text-primary text-3xl font-poynterDispNarrow">
                    Mon objectif :
