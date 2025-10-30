@@ -41,7 +41,7 @@ export const Home = () => {
         <div className=" flex flex-grow  bg-[url(/Logo secondary.png)]">
           <div className="flex-grow  flex justify-center  mx-3  ">
             <div className="flex flex-col items-center justify-center max-w-[550px]">
-              <img src="/Logo main.png" alt="" />
+              <img src="/Logo main.svg" alt="" />
               <p className="mt-5 text-primary text-2xl">
                 Je vous accueille avec douceur, écoute et bienveillance dans un
                 espace où vous pourrez prendre un temps pour vous, en toute
@@ -118,12 +118,12 @@ export const Home = () => {
           alt=""
           className="absolute -bottom-30 -left-16 z-20  fill-secondary h-48 hidden lg:block"
         />
-        <div className="mt-12 min-w-[80%] max-w-[80%] grid grid-cols-1 lg:grid-cols-2 gap-32">
-          <div className="flex flex-col gap-6">
+        <div className="mt-12 min-w-[80%] max-w-[80%] grid grid-cols-1 xl:grid-cols-2 gap-32">
+          <div className="flex flex-col gap-6 items-center">
             <h4 className="font-poynterDispNarrow text-5xl text-primary font-semibold">
               Sabrina Monnot
             </h4>
-            <div className="relative min-h-[400px] h-full bg-[url(/keys.jpeg)] bg-cover bg-center ">
+            <div className="relative min-h-[600px] w-[500px] h-full bg-[url(/home-img.jpeg)] bg-cover bg-center ">
               <div className="inset-x-0 absolute -bottom-6 flex justify-center">
                 <div className="w-[80%] z-40 ">
                   <Button label="Qui suis-je ?" to="qui-suis-je" />
@@ -140,7 +140,7 @@ export const Home = () => {
             <h4 className="font-poynterDispNarrow text-5xl text-primary font-semibold">
               Mon rôle de naturopathe
             </h4>
-            <div className="lg:border-y border-primary min-h-[400px] py-5 flex flex-col justify-center gap-10">
+            <div className="xl:border-y border-primary xl:min-h-[600px] py-5 flex flex-col justify-around">
               <div>
                 <p className="text-primary text-3xl font-poynterDispNarrow">
                    Mon objectif :
