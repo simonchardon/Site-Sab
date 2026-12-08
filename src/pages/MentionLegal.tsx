@@ -24,7 +24,7 @@ export const MentionsLegales = () => {
           <p className="mt-2 text-primary leading-relaxed">
             Le présent site internet, accessible à l’adresse{" "}
             <strong>https://alecoutedesmaux.fr</strong>, est un site
-            <strong> vitrine</strong> présentant les activités de naturopathie
+            <strong> vitrine</strong> présentant les activités de réflexologie plantaire
             de <strong>À l’écoute des maux</strong>.
           </p>
         </section>
@@ -48,7 +48,7 @@ export const MentionsLegales = () => {
             </div>
             <div>
               <dt className="font-medium">Adresse</dt>
-              <dd>Valdahon, France</dd>
+              <dd>14, rue de la Gare – 25800 Valdahon, France</dd>
             </div>
             <div>
               <dt className="font-medium">SIREN / SIRET</dt>
@@ -65,12 +65,11 @@ export const MentionsLegales = () => {
             <div>
               <dt className="font-medium">Contact</dt>
               <dd>
-                {/* Remplacez par l'adresse e‑mail ou le lien vers votre formulaire de contact */}
                 <a
-                  href="mailto:contact@exemple.com"
+                  href="mailto:alecoutedesmaux@outlook.com"
                   className="text-indigo-600 hover:underline"
                 >
-                  contact@exemple.com
+                  alecoutedesmaux@outlook.com
                 </a>
               </dd>
             </div>

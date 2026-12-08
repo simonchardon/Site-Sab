@@ -66,10 +66,22 @@
 	--color-brownprimary: #c77c57;
 	--color-brownsecondary: #d49a81;
 	--color-text-secondary: #f0e6de;
+	--color-ink: #4f5449;
+	--color-muted: #6b6f64;
+	--color-cream: #f7efe8;
+	--color-note: #e6d6c9;
 }
 
-.image-triangle {
+@utility image-triangle {
 	overflow: hidden;
 	clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
 	/* polygon points = cut shape */
+}
+
+.flip-x {
+	transform: scaleX(-1);
+}
+
+section[id] {
+	scroll-margin-top: 7rem;
 }
