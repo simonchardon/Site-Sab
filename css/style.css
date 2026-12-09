@@ -180,10 +180,6 @@ a {
 .btn--primary:hover {
 	opacity: 0.9;
 }
-.btn--outline {
-	border: 2px solid var(--sage);
-	color: var(--sage);
-}
 .btn--outline-terracotta {
 	border: 2px solid var(--terracotta);
 	color: var(--terracotta);
