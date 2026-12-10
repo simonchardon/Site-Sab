@@ -353,12 +353,8 @@ a {
 	}
 }
 
-/* Le header est masqué en haut de page : pas de marge réservée pour l'accueil. */
 main {
 	padding-top: var(--header-h);
-}
-main:has(> .hero:first-child) {
-	padding-top: 0;
 }
 
 /* ===== Accueil ===== */
@@ -918,7 +914,7 @@ main:has(> .hero:first-child) {
 
 /* ===== Placement des pissenlits ===== */
 .deco-hero-left { left: -2rem; bottom: -1rem; width: 6rem; opacity: 0.35; }
-.deco-hero-right { right: -2px; top: 5rem; width: 6rem; opacity: 0.45; }
+.deco-hero-right { right: -2px; top: 0.75rem; width: 6rem; opacity: 0.45; }
 .deco-hero-small { right: 14%; bottom: -2px; width: 5rem; opacity: 0.3; }
 .deco-quote { right: -2px; bottom: -2px; width: 5rem; opacity: 0.3; }
 .deco-reflexo { left: -4px; bottom: -4px; width: 10rem; opacity: 0.25; }
@@ -929,39 +925,9 @@ main:has(> .hero:first-child) {
 .deco-contact { left: -2rem; bottom: -1rem; width: 9rem; opacity: 0.4; }
 @media (min-width: 1024px) {
 	.deco-hero-left { width: 14rem; }
-	.deco-hero-right { width: 13rem; top: 7rem; }
+	.deco-hero-right { width: 13rem; top: 2.5rem; }
 	.deco-quote { width: 8rem; }
 	.deco-reflexo { width: 14rem; }
 	.deco-seance { width: 10rem; top: 2rem; }
 	.deco-prices { width: 11rem; }
-}
-
-/* ===== Header en haut de page : seul le burger reste visible ===== */
-.header {
-	transition: background-color 0.3s ease, box-shadow 0.3s ease;
-}
-.brand {
-	transition: opacity 0.3s ease, visibility 0.3s ease;
-}
-.header--top {
-	background: transparent;
-}
-.header--top .brand {
-	opacity: 0;
-	visibility: hidden;
-}
-.header--top .burger {
-	color: var(--sage);
-	background: rgba(240, 230, 222, 0.85);
-}
-@media (min-width: 1280px) {
-	.header--top .burger {
-		display: flex;
-	}
-	.header--top .nav {
-		display: none;
-	}
-	.header--top .header__bar {
-		flex: 1;
-	}
 }
