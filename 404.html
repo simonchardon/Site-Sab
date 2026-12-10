@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Page introuvable | À l’écoute des maux</title>
+    <script>
+      // Anciennes adresses du site (/mention-legal, /tarifs…) : on redirige vers la bonne page.
+      (function () {
+        var path = window.location.pathname;
+        var base = path.slice(0, path.lastIndexOf("/") + 1);
+        var last = path.slice(path.lastIndexOf("/") + 1).toLowerCase();
+        var target = /mention/.test(last) ? "mentions-legales.html" : "index.html";
+        var anchors = { tarifs: "#tarifs", contact: "#contact", reflexologie: "#reflexologie" };
+        window.location.replace(base + target + (anchors[last] || ""));
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Page introuvable. <a href="index.html">Retour à l’accueil</a></p>
+  </body>
+</html>

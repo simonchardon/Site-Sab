@@ -1,0 +1,933 @@
+/* ===== Polices (Cormorant Garamond et EB Garamond, SIL OFL, hébergées localement) ===== */
+@font-face {
+	font-family: "Cormorant Garamond";
+	font-style: normal;
+	font-weight: 300 700;
+	font-display: swap;
+	src: url("../fonts/CormorantGaramond-normal-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: "Cormorant Garamond";
+	font-style: normal;
+	font-weight: 300 700;
+	font-display: swap;
+	src: url("../fonts/CormorantGaramond-normal-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "Cormorant Garamond";
+	font-style: italic;
+	font-weight: 300 700;
+	font-display: swap;
+	src: url("../fonts/CormorantGaramond-italic-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: "Cormorant Garamond";
+	font-style: italic;
+	font-weight: 300 700;
+	font-display: swap;
+	src: url("../fonts/CormorantGaramond-italic-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "EB Garamond";
+	font-style: normal;
+	font-weight: 400 800;
+	font-display: swap;
+	src: url("../fonts/EBGaramond-normal-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: "EB Garamond";
+	font-style: normal;
+	font-weight: 400 800;
+	font-display: swap;
+	src: url("../fonts/EBGaramond-normal-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: "EB Garamond";
+	font-style: italic;
+	font-weight: 400 800;
+	font-display: swap;
+	src: url("../fonts/EBGaramond-italic-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: "EB Garamond";
+	font-style: italic;
+	font-weight: 400 800;
+	font-display: swap;
+	src: url("../fonts/EBGaramond-italic-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ===== Variables ===== */
+:root {
+	--sage: #70766a;
+	--cream: #f0e6de;
+	--cream-light: #f7efe8;
+	--terracotta: #c77c57;
+	--terracotta-light: #d49a81;
+	--note: #e6d6c9;
+	--ink: #4f5449;
+	--muted: #6b6f64;
+	--header-h: 6rem;
+	--pad-x: 1.25rem;
+	--font-text: "EB Garamond", Georgia, serif;
+	--font-display: "Cormorant Garamond", Georgia, serif;
+	--font-narrow: "Cormorant Garamond", Georgia, serif;
+}
+
+@media (min-width: 1024px) {
+	:root {
+		--header-h: 7rem;
+		--pad-x: 10%;
+	}
+}
+
+/* ===== Base ===== */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+	scroll-padding-top: calc(var(--header-h) + 1rem);
+}
+
+body {
+	margin: 0;
+	background: var(--cream);
+	color: var(--ink);
+	font-family: var(--font-text);
+	font-size: 1.125rem;
+	line-height: 1.6;
+	overflow-x: hidden;
+}
+
+img {
+	max-width: 100%;
+	display: block;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+blockquote {
+	margin: 0;
+}
+
+a {
+	color: inherit;
+}
+
+.section-title {
+	font-family: var(--font-display);
+	font-weight: 700;
+	color: var(--sage);
+	line-height: 1.1;
+	font-size: 2.25rem;
+}
+
+.eyebrow {
+	text-transform: uppercase;
+	letter-spacing: 0.18em;
+	color: var(--terracotta);
+	font-size: 1rem;
+}
+
+.lead {
+	font-size: 1.125rem;
+}
+
+@media (min-width: 1024px) {
+	.section-title {
+		font-size: 3rem;
+	}
+	.eyebrow {
+		font-size: 1.125rem;
+	}
+	.lead {
+		font-size: 1.25rem;
+	}
+}
+
+/* Boutons */
+.btn {
+	display: inline-block;
+	text-align: center;
+	text-decoration: none;
+	border-radius: 999px;
+	padding: 0.9rem 2rem;
+	font-size: 1.25rem;
+	transition: opacity 0.2s, background 0.2s;
+}
+.btn--primary {
+	background: var(--terracotta);
+	color: #fff;
+	font-weight: 700;
+}
+.btn--primary:hover {
+	opacity: 0.9;
+}
+.btn--outline-terracotta {
+	border: 2px solid var(--terracotta);
+	color: var(--terracotta);
+}
+
+/* Décoration pissenlit : la tige part du coin bas-gauche du SVG
+   (bas-droit avec .flip). Toujours la placer contre un bord. */
+.dandelion {
+	position: absolute;
+	height: auto;
+	pointer-events: none;
+	user-select: none;
+}
+.flip {
+	transform: scaleX(-1);
+}
+.desktop-only {
+	display: none;
+}
+@media (min-width: 1024px) {
+	.desktop-only {
+		display: block;
+	}
+	.mobile-only {
+		display: none;
+	}
+}
+
+/* ===== Header ===== */
+.header {
+	position: fixed;
+	inset: 0 0 auto;
+	z-index: 50;
+	background: var(--sage);
+	color: var(--cream);
+}
+.header__bar {
+	height: var(--header-h);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 1rem;
+}
+.brand {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	text-decoration: none;
+}
+.brand img {
+	width: 3rem;
+	border-right: 2px solid var(--cream);
+	padding-right: 0.75rem;
+}
+.brand__name {
+	font-family: var(--font-narrow);
+	font-weight: 700;
+	line-height: 1;
+	font-size: 1.85rem;
+	white-space: nowrap;
+}
+.brand__tagline {
+	display: none;
+	border-left: 1px solid rgba(240, 230, 222, 0.5);
+	padding-left: 1rem;
+	font-style: italic;
+	font-size: 1.1rem;
+}
+.burger {
+	width: 3rem;
+	height: 3rem;
+	border: 0;
+	border-radius: 999px;
+	background: transparent;
+	color: var(--cream);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+}
+.burger:hover {
+	background: rgba(255, 255, 255, 0.1);
+}
+.nav {
+	overflow: hidden;
+	max-height: 0;
+	opacity: 0;
+	transition: max-height 0.3s ease, opacity 0.3s ease;
+	border-top: 1px solid rgba(240, 230, 222, 0.1);
+}
+.nav.is-open {
+	max-height: 26rem;
+	opacity: 1;
+}
+.nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 1.25rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	font-size: 1.25rem;
+}
+.nav a {
+	text-decoration: none;
+	display: block;
+	padding: 0.4rem 0;
+}
+.nav a:hover {
+	opacity: 0.8;
+}
+.nav .nav__cta {
+	display: inline-block;
+	margin-top: 0.5rem;
+	background: var(--cream);
+	color: var(--sage);
+	font-weight: 700;
+	border-radius: 999px;
+	padding: 0.6rem 1.5rem;
+}
+.nav .nav__cta:hover {
+	opacity: 1;
+	background: #fff;
+}
+
+@media (min-width: 640px) {
+	.brand__name {
+		font-size: 2.25rem;
+	}
+}
+@media (min-width: 1024px) {
+	.header__bar {
+		padding: 0 5%;
+	}
+	.brand {
+		gap: 1rem;
+	}
+	.brand img {
+		width: 4.5rem;
+		padding-right: 1rem;
+	}
+}
+@media (min-width: 1280px) {
+	.burger {
+		display: none;
+	}
+	.header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding-right: 5%;
+	}
+	.nav {
+		max-height: none;
+		opacity: 1;
+		border: 0;
+	}
+	.nav ul {
+		flex-direction: row;
+		align-items: center;
+		gap: 1.75rem;
+		padding: 0;
+	}
+	.nav .nav__cta {
+		margin-top: 0;
+	}
+}
+@media (min-width: 1536px) {
+	.brand__tagline {
+		display: block;
+	}
+}
+
+main {
+	padding-top: var(--header-h);
+}
+
+/* ===== Accueil ===== */
+.hero {
+	position: relative;
+	overflow: hidden;
+	padding: 3.5rem 1.25rem 5rem;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	gap: 1.25rem;
+}
+.hero > *:not(.dandelion) {
+	position: relative;
+}
+.hero__logo {
+	width: 100%;
+	max-width: 340px;
+	margin-bottom: 0.5rem;
+}
+.hero h1 {
+	font-family: var(--font-display);
+	font-weight: 600;
+	color: var(--sage);
+	font-size: 3rem;
+	line-height: 1;
+}
+.hero h1 span {
+	color: var(--terracotta);
+	font-style: italic;
+}
+.hero__intro {
+	font-size: 1.125rem;
+	max-width: 42rem;
+}
+.hero__actions {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	width: 100%;
+	margin-top: 0.25rem;
+}
+.hero__phone {
+	color: var(--muted);
+}
+@media (min-width: 640px) {
+	.hero__actions {
+		flex-direction: row;
+		justify-content: center;
+		width: auto;
+	}
+}
+@media (min-width: 1024px) {
+	.hero {
+		padding: 6rem 8% 7rem;
+		gap: 1.5rem;
+	}
+	.hero__logo {
+		max-width: 640px;
+	}
+	.hero h1 {
+		font-size: 4.5rem;
+	}
+	.hero__intro {
+		font-size: 1.5rem;
+	}
+}
+
+/* ===== Citation ===== */
+.quote {
+	position: relative;
+	overflow: hidden;
+	background: var(--terracotta);
+	color: var(--cream);
+	padding: 2.25rem 1.5rem;
+}
+.quote blockquote {
+	position: relative;
+}
+.quote p {
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 1.5rem;
+	line-height: 1.3;
+}
+.quote footer {
+	margin-top: 0.5rem;
+	text-align: right;
+	font-size: 1.125rem;
+}
+@media (min-width: 1024px) {
+	.quote {
+		padding: 3rem 10%;
+	}
+	.quote p {
+		font-size: 2.25rem;
+	}
+	.quote footer {
+		font-size: 1.25rem;
+	}
+}
+
+/* ===== Sections génériques ===== */
+.section {
+	position: relative;
+	overflow: hidden;
+	padding: 3.5rem var(--pad-x);
+}
+.section > *:not(.dandelion) {
+	position: relative;
+}
+.split {
+	display: flex;
+	flex-direction: column;
+	gap: 2.5rem;
+}
+.split > * {
+	flex: 1;
+}
+.stack {
+	display: flex;
+	flex-direction: column;
+	gap: 1.25rem;
+}
+@media (min-width: 1024px) {
+	.section {
+		padding-top: 6rem;
+		padding-bottom: 6rem;
+	}
+	.split {
+		flex-direction: row;
+		align-items: center;
+		gap: 4rem;
+	}
+}
+
+/* Réflexologie */
+.photo-square {
+	width: 100%;
+	max-width: 460px;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+	border-radius: 2rem;
+	margin: 0 auto;
+}
+@media (min-width: 1024px) {
+	.photo-square {
+		border-radius: 2.5rem;
+	}
+}
+
+/* Bienfaits */
+.benefits {
+	background: var(--terracotta-light);
+	color: #fff;
+}
+.benefits__head {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+	border-bottom: 2px solid var(--cream);
+	padding-bottom: 1.5rem;
+}
+.benefits__head h2 {
+	font-family: var(--font-display);
+	font-weight: 700;
+	font-size: 2.25rem;
+	line-height: 1.1;
+}
+.cards {
+	display: grid;
+	gap: 1.25rem;
+	margin-top: 2.5rem;
+}
+.card {
+	background: var(--cream);
+	color: var(--ink);
+	border-radius: 1.5rem;
+	padding: 1.75rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+.card__icon {
+	width: 2.75rem;
+	height: 2.75rem;
+	flex: none;
+}
+.about__naturo svg {
+	width: 2.25rem;
+	height: 2.25rem;
+	flex: none;
+}
+.card h3 {
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 1.5rem;
+	line-height: 1.2;
+	color: var(--sage);
+}
+@media (min-width: 1024px) {
+	.benefits__head {
+		flex-direction: row;
+		align-items: flex-end;
+		justify-content: space-between;
+	}
+	.benefits__head h2 {
+		font-size: 3rem;
+	}
+	.benefits__head p {
+		max-width: 36rem;
+		font-size: 1.25rem;
+	}
+	.cards {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 1.75rem;
+	}
+	.card {
+		padding: 2rem;
+	}
+	.card h3 {
+		font-size: 1.875rem;
+	}
+}
+
+/* Séance */
+.steps {
+	list-style: none;
+	padding: 0;
+	display: grid;
+	gap: 2rem;
+	margin-top: 2.5rem;
+}
+.steps li {
+	border-top: 2px solid var(--sage);
+	padding-top: 1.25rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+.steps__num {
+	font-family: var(--font-display);
+	font-size: 3rem;
+	line-height: 1;
+	color: var(--terracotta);
+}
+.steps h3 {
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 1.5rem;
+	color: var(--sage);
+}
+@media (min-width: 1024px) {
+	.steps {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 2.5rem;
+	}
+	.steps__num {
+		font-size: 3.75rem;
+	}
+	.steps h3 {
+		font-size: 1.875rem;
+	}
+}
+
+/* Tarifs */
+.prices {
+	background: var(--sage);
+	color: var(--cream);
+	display: flex;
+	flex-direction: column;
+	gap: 2.5rem;
+}
+.prices h2 {
+	font-family: var(--font-display);
+	font-weight: 700;
+	font-size: 2.25rem;
+}
+.prices__naturo {
+	font-size: 1rem;
+	opacity: 0.85;
+}
+.gift {
+	margin-top: 0.5rem;
+	border: 2px dashed var(--cream);
+	border-radius: 1.5rem;
+	padding: 1.25rem 1.5rem;
+}
+.gift strong {
+	display: block;
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 1.5rem;
+}
+.price-cards {
+	display: grid;
+	gap: 1.25rem;
+}
+.price-card {
+	border-radius: 1.5rem;
+	padding: 2rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	background: var(--cream);
+	color: var(--ink);
+}
+.price-card--accent {
+	background: var(--terracotta);
+	color: #fff;
+}
+.price-card__label {
+	text-transform: uppercase;
+	letter-spacing: 0.14em;
+	color: var(--terracotta);
+}
+.price-card--accent .price-card__label {
+	color: #fff;
+}
+.price-card h3 {
+	font-family: var(--font-display);
+	font-weight: 600;
+	font-size: 1.875rem;
+	line-height: 1.2;
+	color: var(--sage);
+}
+.price-card--accent h3 {
+	color: #fff;
+}
+.price-card__price {
+	font-family: var(--font-display);
+	font-weight: 700;
+	font-size: 3.75rem;
+	line-height: 1;
+	color: var(--terracotta);
+}
+.price-card--accent .price-card__price {
+	color: #fff;
+}
+@media (min-width: 768px) {
+	.price-cards {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+@media (min-width: 1024px) {
+	.prices {
+		flex-direction: row;
+		gap: 3.5rem;
+	}
+	.prices__info {
+		width: 33%;
+	}
+	.prices h2 {
+		font-size: 3rem;
+	}
+	.price-cards {
+		flex: 1;
+		gap: 1.5rem;
+	}
+	.price-card {
+		padding: 2.25rem;
+	}
+}
+
+/* Contre-indications */
+.warnings h2 {
+	font-size: 1.875rem;
+}
+.warnings ul {
+	padding-left: 1.5rem;
+	line-height: 2;
+}
+.notice {
+	background: var(--note);
+	border-radius: 1.5rem;
+	padding: 1.75rem;
+}
+@media (min-width: 1024px) {
+	.warnings h2 {
+		font-size: 2.25rem;
+	}
+	.warnings .split {
+		align-items: center;
+		gap: 3rem;
+	}
+	.notice {
+		padding: 2rem;
+		font-size: 1.25rem;
+	}
+}
+
+/* Qui suis-je */
+.about {
+	background: var(--cream-light);
+}
+.about__photo {
+	position: relative;
+	width: 100%;
+	max-width: 400px;
+	flex: none !important;
+	margin: 0 auto;
+}
+.about__photo > img:first-child {
+	width: 100%;
+	aspect-ratio: 3 / 4;
+	object-fit: cover;
+	border-radius: 1.5rem;
+}
+.about h2 {
+	font-size: 2.25rem;
+}
+.about__naturo {
+	display: flex;
+	align-items: center;
+	gap: 0.875rem;
+	background: #fff;
+	border-radius: 1rem;
+	padding: 1rem 1.25rem;
+	max-width: 36rem;
+}
+@media (min-width: 1024px) {
+	.about h2 {
+		font-size: 3.75rem;
+	}
+}
+
+/* Contact */
+.contact {
+	position: relative;
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+}
+.contact__info {
+	position: relative;
+	padding: 3.5rem 1.25rem;
+	display: flex;
+	flex-direction: column;
+	gap: 1.75rem;
+}
+.contact h2 {
+	font-family: var(--font-display);
+	font-weight: 700;
+	color: var(--terracotta);
+	font-size: 2.25rem;
+}
+.contact__details {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	border-bottom: 2px solid var(--terracotta);
+	padding-bottom: 1.5rem;
+}
+.contact__details a {
+	color: var(--terracotta);
+	word-break: break-all;
+}
+.hours {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.25rem 1.5rem;
+	max-width: 28rem;
+}
+.contact__actions {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+.contact__photo {
+	min-height: 240px;
+	background: url("../images/bureau.jpeg") center / cover no-repeat;
+}
+@media (min-width: 640px) {
+	.contact__actions {
+		flex-direction: row;
+		flex-wrap: wrap;
+	}
+}
+@media (min-width: 1024px) {
+	.contact {
+		flex-direction: row;
+	}
+	.contact > div {
+		flex: 1;
+	}
+	.contact__info {
+		padding: 5rem 5% 5rem 10%;
+		font-size: 1.25rem;
+	}
+	.contact h2 {
+		font-size: 3rem;
+	}
+	.contact__photo {
+		min-height: 480px;
+		clip-path: polygon(20% 0, 100% 0, 100% 100%, 0 100%);
+	}
+}
+
+/* ===== Footer ===== */
+.footer {
+	background: var(--sage);
+	color: var(--cream);
+	padding: 1.75rem 5%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+	text-align: center;
+}
+.footer__brand {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+}
+.footer__brand img {
+	width: 2.25rem;
+	height: 2.25rem;
+}
+.footer__links {
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+}
+@media (min-width: 1024px) {
+	.footer {
+		flex-direction: row;
+		justify-content: space-between;
+		text-align: left;
+	}
+}
+
+/* ===== Mentions légales ===== */
+.legal {
+	max-width: 48rem;
+	margin: 0 auto;
+	padding: 3rem 1.25rem;
+	color: var(--sage);
+}
+.legal h1 {
+	font-size: 1.875rem;
+	font-weight: 700;
+}
+.legal h2 {
+	font-size: 1.25rem;
+	font-weight: 700;
+	margin-top: 2rem;
+	margin-bottom: 0.5rem;
+}
+.legal dt {
+	font-weight: 700;
+	margin-top: 0.5rem;
+}
+.legal a {
+	color: var(--terracotta);
+}
+
+/* ===== Placement des pissenlits ===== */
+.deco-hero-left { left: -2rem; bottom: -1rem; width: 6rem; opacity: 0.35; }
+.deco-hero-right { right: -2px; top: 0.75rem; width: 6rem; opacity: 0.45; }
+.deco-hero-small { right: 14%; bottom: -2px; width: 5rem; opacity: 0.3; }
+.deco-quote { right: -2px; bottom: -2px; width: 5rem; opacity: 0.3; }
+.deco-reflexo { left: -4px; bottom: -4px; width: 10rem; opacity: 0.25; }
+.deco-seance { right: -2rem; top: 0.5rem; width: 5rem; opacity: 0.3; }
+.deco-prices { left: -2.25rem; bottom: -1.25rem; width: 6rem; opacity: 0.2; }
+.deco-about { right: 100%; bottom: 3rem; width: 7rem; opacity: 0.6; }
+.deco-contact-mobile { right: -2px; top: 0.75rem; width: 5rem; opacity: 0.4; }
+.deco-contact { left: -2rem; bottom: -1rem; width: 9rem; opacity: 0.4; }
+@media (min-width: 1024px) {
+	.deco-hero-left { width: 14rem; }
+	.deco-hero-right { width: 13rem; top: 2.5rem; }
+	.deco-quote { width: 8rem; }
+	.deco-reflexo { width: 14rem; }
+	.deco-seance { width: 10rem; top: 2rem; }
+	.deco-prices { width: 11rem; }
+}

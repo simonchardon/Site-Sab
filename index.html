@@ -6,31 +6,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-    <title>À l’écoute des maux | Sabrina Monnot</title>
+    <title>À l’écoute des maux | Réflexologie plantaire à Valdahon</title>
     <meta name="description"
-      content="Sabrina Monnot vous accompagne avec des méthodes naturelles en naturopathie, réflexologie plantaire et drainage lymphatique, pour retrouver équilibre et bien-être durable." />
+      content="Sabrina Monnot, réflexologue à Valdahon : séances de réflexologie plantaire pour apaiser les tensions, réduire le stress et aider le corps à retrouver son équilibre." />
     <meta
       name="keywords"
-      content="naturopathie, réflexologie plantaire, drainage lymphatique, bien-être, santé naturelle, hygiène de vie, phytologie, gestion du stress, respiration, mouvement, alimentation, relaxation, cohérence cardiaque, sophrologie, méditation, équilibre, énergie vitale, Sabrina Monnot, Valdahon, naturopathe Doubs, écoute bienveillante" />
+      content="réflexologie plantaire, réflexologue, Valdahon, Doubs, détente, stress, sommeil, bien-être, Sabrina Monnot, naturopathe, écoute bienveillante" />
 
     <meta name="author" content="À l’écoute des maux | Sabrina Monnot" />
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:title" content="À l’écoute des maux | Sabrina Monnot" />
     <meta
       property="og:description"
-      content="Découvrez un accompagnement global et bienveillant pour votre santé naturelle : naturopathie, réflexologie plantaire, drainage lymphatique et gestion du stress à Valdahon." />
+      content="Réflexologie plantaire à Valdahon : un temps pour vous, en douceur et en confiance, pour apaiser les tensions et retrouver votre équilibre." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.alecoutedesmaux.fr/" />
     <meta property="og:image"
-      content="https://www.alecoutedesmaux.fr/Logo header.png" />
+      content="https://www.alecoutedesmaux.fr/images/logo-header.png" />
     <meta property="og:locale" content="fr_FR" />
 
     <!-- Twitter Card -->
@@ -38,12 +38,14 @@
     <meta name="twitter:title" content="À l’écoute des maux | Sabrina Monnot" />
     <meta
       name="twitter:description"
-      content="Naturopathie, réflexologie et drainage lymphatique – un accompagnement naturel pour retrouver équilibre, énergie et sérénité." />
+      content="Réflexologie plantaire à Valdahon – un temps pour vous, pour retrouver équilibre, énergie et sérénité." />
     <meta name="twitter:image"
-      content="https://www.alecoutedesmaux.fr/Logo header.png" />
+      content="https://www.alecoutedesmaux.fr/images/logo-header.png" />
 
     <!-- Canonical URL -->
     <link rel="canonical" href="https://www.alecoutedesmaux.fr/" />
+
+    <link rel="stylesheet" href="css/style.css" />
 
     <!-- Theme Color -->
     <meta name="theme-color" content="#ffffff" />
@@ -55,19 +57,282 @@
         "@type": "Organization",
         "name": "À l’écoute des maux",
         "url": "https://www.alecoutedesmaux.fr/",
-        "logo": "https://www.alecoutedesmaux.fr/Logo header.png",
+        "logo": "https://www.alecoutedesmaux.fr/images/logo-header.png",
         "sameAs": [
           "https://www.instagram.com/a_lecoute_des_maux_3/"
         ],
-        "description": "Sabrina Monnot vous accompagne avec des méthodes naturelles en naturopathie, réflexologie plantaire et drainage lymphatique, pour retrouver équilibre et bien-être durable."
+        "description": "Sabrina Monnot, réflexologue à Valdahon : séances de réflexologie plantaire pour apaiser les tensions, réduire le stress et aider le corps à retrouver son équilibre."
       }
     </script>
   </head>
-
   <body>
-    <noscript>Ce site nécessite JavaScript pour fonctionner
-      correctement.</noscript>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <header class="header">
+      <div class="header__bar">
+        <a class="brand" href="index.html#accueil">
+          <img src="images/logo-header.png" alt="" />
+          <span class="brand__name">À l’écoute des maux</span>
+          <span class="brand__tagline">Réflexologie plantaire · Valdahon</span>
+        </a>
+        <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+        </button>
+      </div>
+      <nav class="nav" id="menu" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html#reflexologie">La réflexologie</a></li>
+          <li><a href="index.html#seance">La séance</a></li>
+          <li><a href="index.html#tarifs">Tarifs</a></li>
+          <li><a href="index.html#qui-suis-je">Qui suis-je ?</a></li>
+          <li><a class="nav__cta" href="index.html#contact">Prendre rendez-vous</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Accueil -->
+      <section class="hero" id="accueil">
+        <img class="dandelion deco-hero-left" src="images/flower-brown.svg" alt="" aria-hidden="true" />
+        <img class="dandelion flip deco-hero-right" src="images/flower-primary.svg" alt="" aria-hidden="true" />
+        <img class="dandelion flip deco-hero-small desktop-only" src="images/flower-brown.svg" alt="" aria-hidden="true" />
+
+        <img class="hero__logo" src="images/logo-main.svg" alt="À l’écoute des maux" />
+        <p class="eyebrow">Sabrina Monnot · Réflexologue et naturopathe à Valdahon</p>
+        <h1>La réflexologie plantaire, <span>un temps pour vous</span></h1>
+        <p class="hero__intro">
+          Je vous accueille avec douceur, écoute et bienveillance. Par des pressions précises sur les zones
+          réflexes de vos pieds, la réflexologie aide le corps à retrouver son équilibre et apaise les tensions.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contact">Prendre rendez-vous</a>
+        </div>
+        <p class="hero__phone">Sur rendez-vous · 06 99 69 81 83</p>
+      </section>
+
+      <!-- Citation -->
+      <section class="quote">
+        <img class="dandelion flip deco-quote" src="images/flower-secondary.svg" alt="" aria-hidden="true" />
+        <blockquote>
+          <p>« Le pied est la carte du corps ; toucher le pied, c’est parler au corps tout entier. »</p>
+          <footer>Eunice D. Ingham</footer>
+        </blockquote>
+      </section>
+
+      <!-- La réflexologie -->
+      <section class="section" id="reflexologie">
+        <img class="dandelion deco-reflexo" src="images/flower-primary.svg" alt="" aria-hidden="true" />
+        <div class="split">
+          <div class="stack">
+            <h2 class="section-title">Qu’est-ce que la réflexologie plantaire ?</h2>
+            <p class="lead">
+              Une technique manuelle ancestrale, issue des principes de la médecine traditionnelle chinoise. Elle
+              repose sur l’existence de zones réflexes situées sur les pieds, correspondant à tous les organes,
+              glandes et parties du corps.
+            </p>
+            <p class="lead">
+              Par des mouvements précis de pression sur ces zones, je stimule la circulation de l’énergie vitale
+              et active le processus d’autoguérison du corps, sur les désordres physiques, émotionnels ou
+              énergétiques.
+            </p>
+            <p class="lead">
+              Pratiquée à titre préventif ou pour soulager une problématique ciblée, c’est aussi un moment
+              privilégié pour se détendre et se recentrer.
+            </p>
+          </div>
+          <div>
+            <img class="photo-square" src="images/table.jpeg" alt="Le cabinet de réflexologie et sa table de soin" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Bienfaits -->
+      <section class="section benefits">
+        <div class="benefits__head">
+          <h2>Les bienfaits de la réflexologie</h2>
+          <p class="lead">
+            Elle s’adresse à tous, sans limite d’âge, et s’adapte aux besoins de chacun. Chaque séance est
+            individualisée.
+          </p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="#c77c57" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M12 21c-4-3-7-6-7-10a7 7 0 0 1 14 0c0 4-3 7-7 10z"/><path d="M12 8v6M9 11h6"/></svg>
+            <h3>Détente profonde et lâcher-prise</h3>
+            <p>
+              Élimination du stress, de l’anxiété et des tensions responsables de nombreux troubles : irritabilité,
+              tensions musculaires, troubles du sommeil, troubles digestifs, eczéma…
+            </p>
+          </article>
+          <article class="card">
+            <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="#c77c57" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/></svg>
+            <h3>Régulation du système nerveux central</h3>
+            <p>Un rééquilibrage en douceur pour retrouver calme intérieur, sommeil réparateur et énergie au quotidien.</p>
+          </article>
+          <article class="card">
+            <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="#c77c57" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 12c3-6 6 6 9 0s6 6 9 0"/><path d="M3 17c3-6 6 6 9 0s6 6 9 0" opacity=".5"/></svg>
+            <h3>Amélioration de la circulation sanguine et lymphatique</h3>
+            <p>Favorisant l’élimination des toxines et renforçant le système immunitaire.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Séance -->
+      <section class="section" id="seance">
+        <img class="dandelion flip deco-seance" src="images/flower-brown.svg" alt="" aria-hidden="true" />
+        <div class="stack">
+          <p class="eyebrow">Comment ça se passe</p>
+          <h2 class="section-title">Le déroulement d’une séance</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="steps__num">01</span>
+            <h3>Un temps d’échange</h3>
+            <p>Un moment d’échange est prévu avant la séance, afin de répondre au mieux à vos besoins.</p>
+          </li>
+          <li>
+            <span class="steps__num">02</span>
+            <h3>Le soin réflexe</h3>
+            <p>
+              Installé(e) confortablement, vous recevez des pressions précises sur les zones réflexes de vos pieds.
+            </p>
+          </li>
+          <li>
+            <span class="steps__num">03</span>
+            <h3>Un retour en douceur</h3>
+            <p>
+              Un nouveau moment d’échange après la séance. Ces échanges sont compris dans la durée de la séance
+              (1 h).
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Tarifs -->
+      <section class="section prices" id="tarifs">
+        <img class="dandelion deco-prices" src="images/flower-secondary.svg" alt="" aria-hidden="true" />
+        <div class="prices__info stack">
+          <h2>Tarifs</h2>
+          <p class="lead">Paiements acceptés : chèque, espèces ou carte bancaire.</p>
+          <p class="lead">
+            Certaines mutuelles remboursent partiellement ou totalement les séances. Renseignez-vous auprès de
+            votre organisme.
+          </p>
+          <div class="gift">
+            <strong>Offrir un bon cadeau ?</strong>
+            Contactez-moi par mail ou téléphone.
+          </div>
+          <p class="prices__naturo">Un accompagnement en naturopathie est aussi possible sur demande, contactez-moi.</p>
+        </div>
+        <div class="price-cards">
+          <article class="price-card">
+            <p class="price-card__label">Séance individuelle</p>
+            <h3>Réflexologie plantaire · 1 h</h3>
+            <p class="price-card__price">55 €</p>
+            <p>Un moment d’échange est prévu avant et après la séance, compris dans la durée.</p>
+          </article>
+          <article class="price-card price-card--accent">
+            <p class="price-card__label">Forfait</p>
+            <h3>3 séances de réflexologie</h3>
+            <p class="price-card__price">145 €</p>
+            <p>Selon votre problématique (ou par simple envie !), plusieurs séances peuvent vous être conseillées.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contre-indications -->
+      <section class="section warnings">
+        <div class="split">
+          <div class="stack">
+            <h2 class="section-title">Les contre-indications</h2>
+            <p>La réflexologie plantaire est déconseillée en cas de :</p>
+            <ul>
+              <li>problème cardiaque récent (moins de 6 mois) ;</li>
+              <li>phlébite, thrombose ou autres risques circulatoires majeurs ;</li>
+              <li>premier trimestre de grossesse ;</li>
+              <li>traumatisme récent : inflammation ou infection des pieds (mycose, verrue…) ;</li>
+              <li>opération récente au niveau des pieds.</li>
+            </ul>
+          </div>
+          <div class="notice">
+            <p>
+              <strong>Important :</strong> la réflexologie plantaire ne remplace pas un suivi médical. Elle le
+              complète, sans diagnostic ni prescription, et sans jamais modifier un traitement en cours.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Qui suis-je -->
+      <section class="section about" id="qui-suis-je">
+        <div class="split">
+          <div class="about__photo">
+            <img src="images/sab.jpeg" alt="Portrait de Sabrina Monnot" />
+            <img class="dandelion flip deco-about desktop-only" src="images/flower-brown.svg" alt="" aria-hidden="true" />
+          </div>
+          <div class="stack">
+            <p class="eyebrow">Qui suis-je ?</p>
+            <h2 class="section-title">Sabrina Monnot</h2>
+            <p class="lead">
+              Naturopathe certifiée et praticienne en réflexologie plantaire, formée au centre NATUROFORM à Mathay. Passionnée par le vivant
+              et profondément connectée à la nature, je trouve dans chaque balade un apaisement et une source
+              d’énergie.
+            </p>
+            <p class="lead">
+              Après plusieurs années dans le secteur industriel, j’ai choisi de créer un espace où l’écoute, la
+              bienveillance et la présence à l’instant sont essentielles.
+            </p>
+            <div class="about__naturo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#70766a" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 19c0-8 6-14 15-14-1 9-7 15-15 14z"/><path d="M5 19 13 11"/></svg>
+              <p>
+                Également <strong>naturopathe certifiée</strong>, j’enrichis mes séances de mes compétences en
+                naturopathie.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="contact" id="contact">
+        <img class="dandelion flip deco-contact-mobile mobile-only" src="images/flower-primary.svg" alt="" aria-hidden="true" />
+        <img class="dandelion deco-contact desktop-only" src="images/flower-primary.svg" alt="" aria-hidden="true" />
+        <div class="contact__info">
+          <h2>Prendre rendez-vous</h2>
+          <div class="contact__details">
+            <p><strong>Adresse :</strong> 14 rue de la Gare – 25800 Valdahon</p>
+            <p><strong>Téléphone :</strong> <a href="tel:+33699698183">06 99 69 81 83</a></p>
+            <p><strong>Mail :</strong> <a href="mailto:alecoutedesmaux@outlook.com">alecoutedesmaux@outlook.com</a></p>
+          </div>
+          <dl class="hours">
+            <dt>Lundi</dt><dd>09h00 – 19h00</dd>
+            <dt>Mardi</dt><dd>09h00 – 19h00</dd>
+            <dt>Mercredi</dt><dd>Fermé</dd>
+            <dt>Jeudi</dt><dd>09h00 – 19h00</dd>
+            <dt>Vendredi</dt><dd>09h00 – 19h00</dd>
+            <dt>Samedi</dt><dd>09h00 – 13h00</dd>
+            <dt>Dimanche</dt><dd>Fermé</dd>
+          </dl>
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="tel:+33699698183">Appeler</a>
+            <a class="btn btn--outline-terracotta" href="https://www.instagram.com/a_lecoute_des_maux_3/" target="_blank" rel="noopener">Instagram · a_lecoute_des_maux_3</a>
+          </div>
+        </div>
+        <div class="contact__photo" role="img" aria-label="Le bureau du cabinet"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="footer__brand">
+        <img src="images/logo-header.png" alt="" />
+        À l’écoute des maux · Réflexologie plantaire à Valdahon
+      </span>
+      <div class="footer__links">
+        <a href="https://www.instagram.com/a_lecoute_des_maux_3/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
+        </a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
   </body>
 </html>
