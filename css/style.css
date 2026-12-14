@@ -701,21 +701,29 @@ main {
 }
 @media (min-width: 1024px) {
 	.prices {
-		flex-direction: row;
-		gap: 3.5rem;
+		gap: 3rem;
 	}
 	.prices__info {
-		width: 33%;
+		max-width: 48rem;
 	}
 	.prices h2 {
 		font-size: 3rem;
 	}
 	.price-cards {
-		flex: 1;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
 		gap: 1.5rem;
+	}
+	.price-card:first-child {
+		grid-column: auto;
 	}
 	.price-card {
 		padding: 2.25rem;
+	}
+	.price-card h3 {
+		font-size: 1.625rem;
+	}
+	.gift {
+		max-width: 28rem;
 	}
 }
 
